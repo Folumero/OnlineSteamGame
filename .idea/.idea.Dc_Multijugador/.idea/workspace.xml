@@ -11,20 +11,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="78e1a09c-9d30-4f18-9842-b96b5cfc3be1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Source/Dc_Multijugador/Private/MyClass.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Source/Dc_Multijugador/Public/MyClass.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Dc_Multijugador/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.Dc_Multijugador/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Dc_Multijugador/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Config/DefaultEngine.ini" beforeDir="false" afterPath="$PROJECT_DIR$/Config/DefaultEngine.ini" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Config/DefaultGame.ini" beforeDir="false" afterPath="$PROJECT_DIR$/Config/DefaultGame.ini" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Content/BP_AdvancedGameInstance.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BP_AdvancedGameInstance.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/BP_GameInstace.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/BP_GameInstace.uasset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Content/Input/IMC_Default.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/Input/IMC_Default.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/ServerGame/Bp_MyGameMode.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ServerGame/Bp_MyGameMode.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/TEst.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/TEst.umap" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/ThirdPerson/Lvl_ThirdPerson.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ThirdPerson/Lvl_ThirdPerson.umap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/MainMenu/GM_MainMenu.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/MainMenu/GM_Menu.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/MainMenu/MainMenu.umap" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/MainMenu/TEst.umap" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/ServerGame/GM_Game.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ServerGame/GM_Game.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/ServerGame/GM_mainMenu.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ServerGame/GM_mainMenu.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/UI/BP_Hud.uasset" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Content/UI/W_Sesion.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/UI/W_Sesion.uasset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Dc_Multijugador.uproject" beforeDir="false" afterPath="$PROJECT_DIR$/Dc_Multijugador.uproject" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -479,6 +479,7 @@
       <updated>1758127150754</updated>
       <workItem from="1758127151802" duration="309000" />
       <workItem from="1758127504006" duration="982000" />
+      <workItem from="1758128690776" duration="3610000" />
     </task>
     <servers />
   </component>
